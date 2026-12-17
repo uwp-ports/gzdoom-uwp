@@ -1,6 +1,6 @@
 {
     "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
-    "builtin-baseline": "2c401863dd54a640aeb26ed736c55489c079323b",
+    "builtin-baseline": "97c14fac6bd8e499252d344bb25ca4852b43b1b7",
     "features":
     {
         "vcpkg-libvpx":

@@ -148,7 +148,7 @@ void I_PrintStr(const char *cp)
 
 extern int uwp_ChooseWad(WadStuff* wads, int numwads, int defaultiwad, int& autoloadflags);
 
-int I_PickIWad (WadStuff *wads, int numwads, bool showwin, int defaultiwad, int& autoloadflags)
+int I_PickIWad (WadStuff *wads, int numwads, bool showwin, int defaultiwad, int& autoloadflags, FString& extraArgs)
 {
 	if (!showwin)
 	{

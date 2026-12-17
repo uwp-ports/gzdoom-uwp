@@ -1649,7 +1649,7 @@ class GLDefsParser
 							sc.ScriptError("Shader must have a name to use cvar uniforms");
 
 						int cvarflags = CVAR_MOD|CVAR_ARCHIVE|CVAR_VIRTUAL;
-						FBaseCVar *cvar;
+						FBaseCVar *cvar = 0;
 						FString cvarname;
 						void (*callback)(FBaseCVar&) = nullptr;
 

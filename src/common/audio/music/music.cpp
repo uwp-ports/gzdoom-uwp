@@ -789,7 +789,10 @@ bool S_ChangeMusic(const char* musicname, int order, bool looping, bool force)
 
 		// This config var is only effective when opening a music stream so there's no need for active synchronization. Setting it here is sufficient.
 		// Ideally this should have been a parameter to ZMusic_OpenSong, but that would have necessitated an API break.
+// uwp todo: need to rebase uwp zmusic to get the missing zmusic_mod_preferredplayer change
+#if 0
 		ChangeMusicSettingInt(zmusic_mod_preferredplayer, mus_playing.handle, mod_player, &scratch);
+#endif
 		mus_playing.handle = ZMusic_OpenSong(mreader, devp ? (EMidiDevice)devp->device : MDEV_DEFAULT, devp ? devp->args.GetChars() : "");
 		if (mus_playing.handle == nullptr)
 		{

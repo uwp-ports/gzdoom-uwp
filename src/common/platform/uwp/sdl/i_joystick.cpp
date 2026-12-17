@@ -179,6 +179,20 @@ public:
 		Enabled = enabled;
 	}
 
+	bool AllowsEnabledInBackground() {
+		return false;
+	};
+
+	bool GetEnabledInBackground() {
+		return false;
+	}
+
+	void SetEnabledInBackground(bool enabled) {
+		// noop
+	};
+
+
+
 	virtual FString GetIdentifier()
 	{
 		char id[16];
@@ -416,6 +430,18 @@ public:
 	{
 		Enabled = enabled;
 	}
+
+	bool AllowsEnabledInBackground() {
+		return false;
+	};
+
+	bool GetEnabledInBackground() {
+		return false;
+	}
+
+	void SetEnabledInBackground(bool enabled) {
+		// noop
+	};
 
 	// Used by the saver to not save properties that are at their defaults.
 	virtual bool IsSensitivityDefault() { return Multiplier == 1.0f; }

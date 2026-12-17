@@ -1454,7 +1454,7 @@ if (CMAKE_SYSTEM_NAME STREQUAL "WindowsStore")
 		${CMAKE_BINARY_DIR}/ZMusic-uwp/build/source/Release/zmusic.dll
 		${CMAKE_BINARY_DIR}/ZMusic-uwp/build/source/Release/FLAC.dll
 		${CMAKE_BINARY_DIR}/ZMusic-uwp/build/source/Release/libmp3lame.dll
-		${CMAKE_BINARY_DIR}/ZMusic-uwp/build/source/Release/mpg123.dll
+		${CMAKE_BINARY_DIR}/ZMusic-uwp/build/source/Release/mpg123-0.dll
 		${CMAKE_BINARY_DIR}/ZMusic-uwp/build/source/Release/ogg.dll
 		${CMAKE_BINARY_DIR}/ZMusic-uwp/build/source/Release/opus.dll
 		${CMAKE_BINARY_DIR}/ZMusic-uwp/build/source/Release/sndfile.dll
