@@ -450,10 +450,24 @@ set( PLAT_UWP_SOURCES
 
 if (CMAKE_SYSTEM_NAME STREQUAL "WindowsStore")
 	set_source_files_properties (common/platform/uwp/system_uwp.cpp PROPERTIES COMPILE_OPTIONS "-permissive;-ZW")
+
+	include(FetchContent)
+	FetchContent_Declare(imgui GIT_REPOSITORY https://github.com/ocornut/imgui.git GIT_TAG v1.91.9)
+	FetchContent_MakeAvailable(imgui)
+	include_directories(${imgui_SOURCE_DIR} ${imgui_SOURCE_DIR}/backends)
+	set( IMGUI_SOURCES
+		${imgui_SOURCE_DIR}/imgui.cpp
+		${imgui_SOURCE_DIR}/imgui_draw.cpp
+		${imgui_SOURCE_DIR}/imgui_tables.cpp
+		${imgui_SOURCE_DIR}/imgui_widgets.cpp
+		${imgui_SOURCE_DIR}/backends/imgui_impl_sdl2.cpp
+		${imgui_SOURCE_DIR}/backends/imgui_impl_opengl3.cpp )
 endif()
 
 set( PLAT_UWP_SDL_SOURCES
 	common/platform/uwp/sdl/hardware.cpp
+	common/platform/uwp/sdl/launcher.cpp
+	${IMGUI_SOURCES}
 	common/platform/uwp/sdl/i_gui.cpp
 	common/platform/uwp/sdl/i_input.cpp
 	common/platform/uwp/sdl/i_joystick.cpp

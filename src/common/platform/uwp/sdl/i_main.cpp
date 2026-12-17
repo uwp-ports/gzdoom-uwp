@@ -68,6 +68,7 @@ void Linux_I_FatalError(const char* errortext);
 
 // PUBLIC FUNCTION PROTOTYPES ----------------------------------------------
 int GameMain();
+void RunLauncher(const char* dataDir, FArgs* args);
 
 // PRIVATE FUNCTION PROTOTYPES ---------------------------------------------
 
@@ -121,6 +122,8 @@ int main (int argc, char **argv)
 	//Cannot write into exe folder in UWP
 #ifdef _WINDOWS_UWP
 	progdir = uwp_GetAppDataPath() + "\\";
+
+	RunLauncher(progdir.GetChars(), Args);
 #else
 	progdir = ".\\";
 #endif
